@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Portfolio of Muhamad Zulfa Setiawan - MZSSTUDIO" />
+  <meta name="author" content="Muhamad Zulfa Setiawan" />
+  <title>Portfolio | Muhamad Zulfa Setiawan</title>
+  <!-- Favicon-->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <!-- Custom Google font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Bootstrap icons-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Core theme CSS (includes Bootstrap)-->
+  <link href="css/styles.css" rel="stylesheet" />
+  <style>
+    /* ===== ADDITIONAL FIXES FOR MOBILE & CLEAN IMAGES ===== */
+    /* Force clean card rendering - no extra shadows or borders inside images */
+    .card {
+      background: white;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .project-card-custom {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      width: 100%;
+      padding: 1rem;
+    }
+    
+    .project-text {
+      flex: 1;
+      padding: 0.5rem;
+    }
+    
+    .project-text h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.75rem;
+    }
+    
+    .project-text p {
+      color: #4a5568;
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+    
+    /* Image styling - no extra boxes or borders */
+    .project-img {
+      width: 260px !important;
+      max-width: 40% !important;
+      height: auto !important;
+      object-fit: contain;
+      border-radius: 16px;
+      background: transparent;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+      display: block;
+    }
+    
+    .project-img:hover {
+      transform: scale(1.02);
+    }
+    
+    /* Remove any possible inner borders or background boxes */
+    .card-body {
+      padding: 0 !important;
+      background: white;
+    }
+    
+    .overflow-hidden {
+      overflow: hidden;
+    }
+    
+    /* Responsive: perfect mobile layout */
+    @media (max-width: 768px) {
+      .project-card-custom {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+        gap: 1.2rem;
+      }
+      
+      .project-text {
+        text-align: center;
+        width: 100%;
+        padding: 0;
+      }
+      
+      .project-img {
+        width: 85% !important;
+        max-width: 280px !important;
+        margin: 0 auto;
+      }
+      
+      .project-text h2 {
+        font-size: 1.4rem;
+      }
+      
+      .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+      
+      /* Fix spacing for portfolio section */
+      .py-5 {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+      }
+      
+      .mb-5 {
+        margin-bottom: 1.5rem !important;
+      }
+    }
+    
+    /* Extra small devices */
+    @media (max-width: 480px) {
+      .project-img {
+        width: 100% !important;
+        max-width: 240px !important;
+      }
+      
+      .project-text h2 {
+        font-size: 1.3rem;
+      }
+    }
+    
+    /* Clean card borders and ensure no weird leftover boxes */
+    .shadow.rounded-4 {
+      box-shadow: 0 15px 35px rgba(0,0,0,0.08) !important;
+    }
+    
+    /* Remove any background artifacts from images */
+    img {
+      background-color: transparent;
+    }
+    
+    /* Navbar active refinement */
+    .navbar-nav .nav-link.active {
+      background: linear-gradient(135deg, #6366f1, #9333ea);
+      color: white !important;
+      border-radius: 40px;
+      padding: 8px 18px !important;
+    }
+    
+    /* CTA section consistency */
+    .bg-gradient-primary-to-secondary {
+      background: linear-gradient(135deg, #1e30f3 0%, #e21e80 100%);
+    }
+  </style>
+</head>
+<body class="d-flex flex-column h-100 bg-light">
+  <main class="flex-shrink-0 fade-page">
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+      <div class="container px-5">
+        <a class="navbar-brand" href="index.html">
+          <span class="fw-bolder text-primary">MZSSTUDIO</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="certificates.html">Certificates</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section class="py-5">
+      <div class="container px-5 mb-5">
+        <div class="text-center mb-5">
+          <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Portfolio</span></h1>
+        </div>
+        <div class="row gx-5 justify-content-center">
+          <div class="col-lg-11 col-xl-9 col-xxl-8">
+            
+            <!-- Project Card 1 -->
+            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+              <div class="card-body p-0">
+                <div class="project-card-custom">
+                  <div class="project-text p-4 p-lg-5">
+                    <h2 class="fw-bolder">Dicoding Bootcamp Project</h2>
+                    <p>Project hasil pembelajaran bootcamp Dicoding mengenai pengembangan website dan teknologi digital.</p>
+                  </div>
+                  <img class="project-img" src="assets/project 1.PNG" alt="Dicoding Project" />
+                </div>
+              </div>
+            </div>
+            
+            <!-- Project Card 2 -->
+            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+              <div class="card-body p-0">
+                <div class="project-card-custom">
+                  <div class="project-text p-4 p-lg-5">
+                    <h2 class="fw-bolder">Website Development</h2>
+                    <p>Project hasil pembelajaran bootcamp Dicoding mengenai pengembangan website dan teknologi digital.</p>
+                  </div>
+                  <img class="project-img" src="assets/project 2.PNG" alt="Web Development Project" />
+                </div>
+              </div>
+            </div>
+            
+            <!-- Project Card 3 -->
+            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+              <div class="card-body p-0">
+                <div class="project-card-custom">
+                  <div class="project-text p-4 p-lg-5">
+                    <h2 class="fw-bolder">Frontend Innovation</h2>
+                    <p>Project hasil pembelajaran bootcamp Dicoding mengenai pengembangan website dan teknologi digital.</p>
+                  </div>
+                  <img class="project-img" src="assets/project 3.png" alt="Frontend Innovation" />
+                </div>
+              </div>
+            </div>
+            
+            <!-- Project Card 4 - Music Player UI -->
+            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+              <div class="card-body p-0">
+                <div class="project-card-custom">
+                  <div class="project-text p-4 p-lg-5">
+                    <h2 class="fw-bolder">Music Player UI Design (Figma)</h2>
+                    <p>Membuat desain tampilan aplikasi music player menggunakan Figma dengan konsep modern dan user-friendly.</p>
+                  </div>
+                  <img class="project-img" src="assets/project 4.png" alt="Music Player UI Design" />
+                </div>
+              </div>
+            </div>
+            
+            <!-- Project Card 5 - T-Shirt / Clothing Design (FIXED: removed duplicate & cleaned) -->
+            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+              <div class="card-body p-0">
+                <div class="project-card-custom">
+                  <div class="project-text p-4 p-lg-5">
+                    <h2 class="fw-bolder">T-Shirt / Clothing Design</h2>
+                    <p>Mendesain konsep visual baju/clothing dengan gaya modern untuk kebutuhan fashion dan branding.</p>
+                  </div>
+                  <img class="project-img" src="assets/project 5.png" alt="Clothing Fashion Design" />
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Call to action section -->
+    <section class="py-5 bg-gradient-primary-to-secondary text-white">
+      <div class="container px-5 my-5">
+        <div class="text-center">
+          <h2 class="display-4 fw-bolder mb-4">Let's build something together</h2>
+          <a class="btn btn-outline-light btn-lg px-5 py-3 fs-6 fw-bolder" href="contact.html">Contact me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="bg-white py-4 mt-auto">
+    <div class="container px-5">
+      <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+        <div class="col-auto"><div class="small m-0">Copyright &copy; 2026 Muhamad Zulfa Setiawan. All Rights Reserved.</div></div>
+        <div class="col-auto">
+          <a class="small" href="#!">Privacy</a>
+          <span class="mx-1">&middot;</span>
+          <a class="small" href="#!">Terms</a>
+          <span class="mx-1">&middot;</span>
+          <a class="small" href="#!">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Bootstrap core JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Core theme JS -->
+  <script src="js/scripts.js"></script>
+  <script>
+    // Additional small script to ensure no leftover box artifacts on images (just safety)
+    document.addEventListener('DOMContentLoaded', function() {
+      // Force all project images to have clean display and no extra backgrounds
+      const projectImages = document.querySelectorAll('.project-img');
+      projectImages.forEach(img => {
+        img.style.backgroundColor = 'transparent';
+        img.style.border = 'none';
+        img.style.outline = 'none';
+        img.style.boxShadow = '0 6px 14px rgba(0,0,0,0.05)';
+        // Also ensure if image fails to load, no broken box artifact
+        img.onerror = function() {
+          this.style.opacity = '0.8';
+          this.style.minHeight = '140px';
+          this.style.background = '#f0f2f5';
+        };
+      });
+      
+      // Fix any possible misalignment on mobile due to dynamic content
+      const handleResize = () => {
+        const cards = document.querySelectorAll('.project-card-custom');
+        if (window.innerWidth <= 768) {
+          cards.forEach(card => {
+            card.style.flexDirection = 'column';
+          });
+        } else {
+          cards.forEach(card => {
+            card.style.flexDirection = 'row';
+          });
+        }
+      };
+      window.addEventListener('resize', handleResize);
+      handleResize();
+    });
+  </script>
+</body>
+</html>
